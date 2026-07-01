@@ -17,5 +17,6 @@ http://www.mulesoft.org/schema/mule/jms http://www.mulesoft.org/schema/mule/jms/
 		<http:listener doc:name="Listener" doc:id="1ba48f29-f0b7-4462-8603-6fcb1c5193a3" config-ref="HTTP_Listener_config" path="/activemq"/>
 		<jms:publish doc:name="Publish" doc:id="763677ed-3c91-4f29-aa8b-af2fbc310e2d" config-ref="JMS_Config" destination="Kasiram"/>
 		<logger level="INFO" doc:name="Logger" doc:id="11a85e69-8a46-4557-919c-9e7e40676df4" message="#[payload]"/>
+		<logger level="INFO" doc:name="Logger" doc:id="655e3ab7-6189-49af-8269-504031e9e4b8" message="--Github--"/>
 	</flow>
 </mule>
